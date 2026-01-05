@@ -1,7 +1,3 @@
-Paste2
-Create Paste
-Followup Paste
-QR
 import React, { useState, useEffect } from 'react';
 import { 
   ShoppingBag, 
@@ -373,6 +369,3 @@ export default function App() {
     </div>
   );
 }
-
-© 2006 - 2026 Paste2.org.
-Follow paste2.org on Twitter
